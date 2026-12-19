@@ -98,11 +98,12 @@ CONTENT = {
                 "Algoritmo voraz que compara dos estrategias y nunca sacrifica una tarea más prioritaria; probado con pytest sin red.",
                 "API REST con FastAPI y Pydantic, SQLAlchemy con migraciones Alembic, restricciones en la BD y registro de decisiones técnicas.",
             ], "Stack: Python, FastAPI, SQLAlchemy, Alembic, pytest, React, TypeScript estricto, Vitest, Testing Library"),
-            ("Marianne Houses", "web inmobiliaria y automatización · cliente en La Habana", [
-                "Catálogo de propiedades con filtros, ficha por propiedad y panel de administración con login.",
-                "Automatización del flujo de fotos: script que importa las fotos de WhatsApp, las ordena y reduce, y carga masiva a la API de Cloudinary con Python.",
-                "En desarrollo: bot de Telegram que recibe fotos y datos de una casa y la publica en la web mediante APIs.",
-            ], "Stack: React, TypeScript, Firebase, Cloudinary API, Python, Telegram API, Bash | " + link("mariannehouses.com")),
+            ("Marianne Houses", "web inmobiliaria con publicación automatizada mediante IA · en producción", [
+                "Bot de Telegram que convierte fotos y un texto en una propiedad publicada, con aprobación humana antes de salir a la web.",
+                "Flujo completo: webhook serverless en Vercel, Redis, GitHub Actions, Cloudinary y despliegue continuo.",
+                "Integración de Claude para extraer los datos, con una validación que descarta los datos clave que no aparecen en el texto original.",
+                "Sitemap y optimización de imágenes automatizados (una portada pasó de 153 KB a 62 KB).",
+            ], "Stack: React, TypeScript, Node.js, Telegram API, Claude, GitHub Actions, Redis, Vercel, Cloudinary, Firebase | " + link("mariannehouses.com")),
             ("Smart Event Planner", "app de escritorio · entorno hospitalario", [
                 "Motor de reglas que valida capacidad y turnos de recursos, personal requerido por sala e incompatibilidades clínicas, y busca automáticamente los próximos huecos válidos.",
             ], "Stack: Python, Flet · contraseñas con hash PBKDF2"),
@@ -160,11 +161,12 @@ CONTENT = {
                 "Greedy algorithm that compares two strategies and never sacrifices a higher-priority task; tested with pytest, no network needed.",
                 "REST API with FastAPI and Pydantic, SQLAlchemy with Alembic migrations, database constraints and a written decision log.",
             ], "Stack: Python, FastAPI, SQLAlchemy, Alembic, pytest, React, strict TypeScript, Vitest, Testing Library"),
-            ("Marianne Houses", "real estate website and automation · client in Havana", [
-                "Property catalog with filters, per-property pages and a login-protected admin panel.",
-                "Automated photo pipeline: a script imports WhatsApp photos, orders and resizes them, then bulk-uploads to the Cloudinary API with Python.",
-                "In progress: Telegram bot that receives a property's photos and details and publishes it on the site through APIs.",
-            ], "Stack: React, TypeScript, Firebase, Cloudinary API, Python, Telegram API, Bash | " + link("mariannehouses.com")),
+            ("Marianne Houses", "real estate website with AI-automated publishing · in production", [
+                "Telegram bot that turns photos and a text into a published property listing, with human approval before it goes live.",
+                "End-to-end pipeline: serverless webhook on Vercel, Redis, GitHub Actions, Cloudinary and continuous deployment.",
+                "Claude integration for data extraction, with validation that discards key facts not found in the original text.",
+                "Automated sitemap and image optimization (one cover image went from 153 KB to 62 KB).",
+            ], "Stack: React, TypeScript, Node.js, Telegram API, Claude, GitHub Actions, Redis, Vercel, Cloudinary, Firebase | " + link("mariannehouses.com")),
             ("Smart Event Planner", "desktop app · hospital setting", [
                 "Rules engine that validates resource capacity and shifts, required staff per room and clinical incompatibilities, and finds the next valid time slots automatically.",
             ], "Stack: Python, Flet · PBKDF2 password hashing"),

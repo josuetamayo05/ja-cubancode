@@ -52,7 +52,7 @@ export const siteData: SiteData = {
     paragraphs: [
       "Soy desarrollador de software y estudiante de Ciencias de la Computación en la Universidad de La Habana. Desde 2023 trabajo como freelance bajo la marca JA CubanCode, creando productos reales para negocios: sistemas de gestión, automatizaciones, bots, sitios con panel de administración y aplicaciones a medida.",
       "Me gusta el trabajo completo: entender cómo funciona el negocio, modelar los datos, diseñar la arquitectura y llevarlo a producción con pruebas. Trabajo con React y TypeScript en el frontend; Python (FastAPI), PostgreSQL y Supabase en el backend; y empaqueto para Android y escritorio con Capacitor, Tauri y Flutter.",
-      "Ahora mismo estoy llevando VendeFlex a un SaaS multiempresa con un bot de Telegram que hace de recepcionista, cobrador y asistente, y un agente con IA que consulta los datos del negocio respetando permisos. En paralelo construyo PlanFlex, que combina un modelo de lenguaje con un planificador determinista, y un bot que publica propiedades en Marianne Houses desde Telegram.",
+      "Ahora mismo estoy llevando VendeFlex a un SaaS multiempresa con un bot de Telegram que hace de recepcionista, cobrador y asistente, y un agente con IA que consulta los datos del negocio respetando permisos. En paralelo construyo PlanFlex, que combina un modelo de lenguaje con un planificador determinista. Para Marianne Houses desarrollé un bot que convierte fotos y un texto enviados por Telegram en una propiedad publicada en la web.",
     ],
     facts: [
       { label: "Ubicación", value: "Cuba · remoto o presencial" },
@@ -196,8 +196,8 @@ export const siteData: SiteData = {
       kind: "Web inmobiliaria · Automatización",
       category: "web",
       summary:
-        "Sitio para una inmobiliaria de residencias de alto nivel: catálogo de propiedades con panel propio, flujo automatizado de fotos y un bot de Telegram (en desarrollo) para publicar casas sin tocar código.",
-      tech: ["React", "TypeScript", "Firebase", "Cloudinary API", "Python", "Telegram API", "Bash"],
+        "Web inmobiliaria en producción para una agencia de La Habana, con un bot de Telegram que usa IA para convertir fotos y un texto en una propiedad publicada, con aprobación humana antes de salir a la web.",
+      tech: ["React", "TypeScript", "Node.js", "Telegram API", "Claude", "GitHub Actions", "Redis", "Vercel", "Cloudinary API", "Firebase", "Python"],
       cover: {
         src: "/projects/marianne-houses.jpg",
         alt: "Portada de Marianne Houses: Exclusividad y elegancia en La Habana",
@@ -208,18 +208,22 @@ export const siteData: SiteData = {
         context:
           "La inmobiliaria necesitaba un catálogo propio, con una imagen a la altura de sus propiedades, que su equipo pudiera actualizar sin depender de un programador.",
         solution:
-          "Diseñé una web de estética premium y un panel de administración con acceso protegido para crear y editar propiedades. Las imágenes se sirven optimizadas desde Cloudinary y cada propiedad tiene su propia página, lista para compartir y posicionar en buscadores.",
+          "Diseñé una web de estética premium y un panel de administración con acceso protegido para crear y editar propiedades. Las imágenes se sirven optimizadas desde Cloudinary y cada propiedad tiene su propia página, lista para compartir y posicionar en buscadores. Para publicar sin tocar código desarrollé un bot de Telegram: un webhook serverless en Vercel guarda las fotos y el texto en Redis, GitHub Actions ejecuta a Claude para extraer los datos y, tras la confirmación, sube las fotos a Cloudinary, compila y despliega.",
         highlights: [
           "Catálogo con filtros por zona y tipo de operación (venta o renta)",
           "Ficha de propiedad con galería y contacto directo por WhatsApp",
           "Panel de administración con inicio de sesión (Firebase)",
           "Script que importa las fotos recibidas por WhatsApp, las ordena y las reduce antes de subirlas",
           "Carga masiva a la API de Cloudinary con Python",
-          "En desarrollo: bot de Telegram que recibe fotos y datos de una casa y la publica en la web mediante APIs",
-          "SEO técnico: metadatos por página, sitemap y robots.txt",
+          "Bot de Telegram que convierte fotos y un texto en una propiedad publicada, con un resumen para aprobar o cancelar antes de salir a la web",
+          "Validación contra datos inventados: precio, zona, habitaciones, baños, garaje y metros se descartan si la cita que los respalda no está en el texto original",
+          "Privilegios mínimos: el modelo corre sin herramientas ni acceso a las demás claves, y el webhook exige un secreto y atiende a un solo usuario",
+          "Tolerancia a fallos: sin mensajes duplicados ni publicaciones dobles, con aviso y opción de reintentar",
+          "Imágenes adaptadas a cada dispositivo: una portada pasó de 153 KB a 62 KB",
+          "SEO técnico: metadatos por página, robots.txt y sitemap regenerado en cada build",
         ],
         role: "Diseño, desarrollo, panel de administración, automatizaciones y despliegue.",
-        next: "Terminar el bot de publicación para que la clienta añada propiedades desde el móvil.",
+        next: "Abrir el bot a la clienta para que publique desde su propio teléfono; hoy atiende a un solo usuario autorizado.",
       },
     },
     {
