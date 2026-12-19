@@ -139,8 +139,14 @@ export const siteData: SiteData = {
       tech: ["Python", "FastAPI", "SQLAlchemy", "Alembic", "pytest", "React", "TypeScript", "Tailwind CSS", "Vitest", "LLM"],
       cover: {
         src: "/projects/planflex.jpg",
-        alt: "Pantallas de PlanFlex: planificar con la IA, horario de hoy y resumen de la semana",
+        alt: "PlanFlex en iPhone: horario de hoy por bloques, resumen de la semana y planificación con IA (en desarrollo)",
       },
+      gallery: [
+        {
+          src: "/projects/planflex-planificar.jpg",
+          alt: "PlanFlex en iPhone: pantalla de bienvenida y pantalla Planificar con tareas y eventos fijos",
+        },
+      ],
       caseStudy: {
         context:
           "Organizar la semana en un calendario es tedioso: hay que decidir a mano a qué hora va cada cosa, encajarla alrededor de clases o trabajo y rehacerlo todo cuando algo cambia.",
