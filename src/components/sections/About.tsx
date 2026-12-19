@@ -30,9 +30,9 @@ export default function About() {
 
         <motion.div {...reveal} className="mt-16">
           <h3 className="eyebrow">Stack</h3>
-          <div className="mt-6 grid gap-px overflow-hidden rounded-2xl border border-white/[0.07] bg-white/[0.07] sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-6 grid gap-px overflow-hidden rounded-2xl border border-white/[0.07] bg-white/[0.07] sm:grid-cols-2 lg:grid-cols-5">
             {skills.map((group) => (
-              <div key={group.title} className="bg-ink-900 p-6">
+              <div key={group.title} className="bg-ink-900 p-6 last:sm:col-span-2 last:lg:col-span-1">
                 <h4 className="text-sm font-semibold">{group.title}</h4>
                 <ul className="mt-4 flex flex-wrap gap-1.5">
                   {group.items.map((item) => (

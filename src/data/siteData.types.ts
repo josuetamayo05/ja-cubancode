@@ -72,6 +72,8 @@ export type SiteData = {
     email?: string;
     linkedin?: string;
     cvUrl?: string;
+    /** CV en inglés */
+    cvUrlEn?: string;
   };
   brand: {
     name: string;

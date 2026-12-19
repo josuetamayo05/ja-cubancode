@@ -9,6 +9,18 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#09090B" />
+    <script>
+      // Aplica el tema guardado (o el del sistema) antes de pintar, sin parpadeo.
+      (function () {
+        var t;
+        try { t = localStorage.getItem("theme"); } catch (e) {}
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.dataset.theme = t;
+        document.querySelector('meta[name="theme-color"]').content = t === "light" ? "#FAFAF9" : "#09090B";
+      })();
+    </script>
 
     <title>JA CubanCode | Josué Tamayo, desarrollador full stack</title>
     <meta

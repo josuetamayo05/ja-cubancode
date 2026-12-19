@@ -93,13 +93,17 @@ function ProjectCard({ project }: { project: Project }) {
         className="card group flex h-full flex-col overflow-hidden transition-colors hover:border-white/20"
       >
         <div className="aspect-[16/10] overflow-hidden border-b border-white/[0.07] bg-ink-850">
-          {project.cover && (
+          {project.cover ? (
             <img
               src={project.cover.src}
               alt={project.cover.alt}
               loading="lazy"
               className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
             />
+          ) : (
+            <div className="grid h-full place-items-center bg-gradient-to-br from-accent/15 via-ink-850 to-ink-850">
+              <span className="font-mono text-sm text-zinc-300">{project.title}</span>
+            </div>
           )}
         </div>
         <div className="flex flex-1 flex-col p-6">
@@ -163,7 +167,7 @@ export default function Projects() {
         <SectionHeader
           eyebrow="Proyectos"
           title="Trabajo real, para negocios reales."
-          desc="Una selección de lo que he construido: productos propios, webs para clientes y software a medida."
+          desc="Una selección de lo que he construido: productos propios, automatizaciones, bots y software a medida."
         />
 
         <div className="space-y-6">

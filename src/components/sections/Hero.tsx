@@ -52,6 +52,18 @@ export default function Hero() {
                 <Download size={16} /> Descargar CV
               </a>
             )}
+            {person.cvUrlEn && (
+              <a
+                href={person.cvUrlEn}
+                download
+                hrefLang="en"
+                lang="en"
+                aria-label="Download resume in English"
+                className="btn-ghost"
+              >
+                <Download size={16} /> CV in English
+              </a>
+            )}
             <a
               href={brand.github}
               target="_blank"

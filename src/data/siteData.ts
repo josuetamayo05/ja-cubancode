@@ -17,12 +17,13 @@ export const siteData: SiteData = {
   person: {
     name: "Josué Tamayo",
     role: "Desarrollador Full Stack",
-    location: "Cuba · trabajo remoto",
+    location: "Cuba · remoto o presencial",
     availability: "Disponible para proyectos freelance y empleo",
     photo: { src: "/foto/josue-tamayo.jpg", alt: "Retrato de Josué Tamayo" },
-    // email: "tu@correo.com",
+    email: "jacubancode@gmail.com",
     // linkedin: "https://www.linkedin.com/in/...",
-    // cvUrl: "/cv/josue-tamayo-cv.pdf",
+    cvUrl: "/cv/josue-tamayo-cv.pdf",
+    cvUrlEn: "/cv/josue-tamayo-cv-en.pdf",
   },
 
   brand: {
@@ -37,26 +38,26 @@ export const siteData: SiteData = {
 
   hero: {
     eyebrow: "Disponible para proyectos y empleo",
-    headline: "Desarrollo software que los negocios usan todos los días.",
+    headline: "Software full stack, automatizaciones e IA para negocios reales.",
     intro:
-      "Soy Josué Tamayo, desarrollador full stack. Construyo aplicaciones web, móviles y de escritorio de principio a fin: desde entender el problema hasta dejar el producto publicado y funcionando.",
+      "Soy Josué Tamayo, desarrollador full stack. Diseño y construyo productos completos: aplicaciones con sincronización offline, APIs, bots de Telegram, agentes con IA y algoritmos de planificación, con pruebas automáticas y en producción.",
     stats: [
-      { value: "2+", label: "años desarrollando" },
-      { value: "8+", label: "proyectos construidos" },
-      { value: "3", label: "plataformas: web, móvil, escritorio" },
+      { value: "3+", label: "años desarrollando" },
+      { value: "10+", label: "proyectos construidos" },
+      { value: "4", label: "plataformas: web, Android, escritorio, bots" },
     ],
   },
 
   about: {
     paragraphs: [
-      "Soy desarrollador de software, formado en Ciencias de la Computación. Desde hace dos años trabajo como freelance bajo la marca JA CubanCode, creando productos reales para negocios: tiendas online, catálogos, sitios inmobiliarios y aplicaciones de gestión.",
-      "Me gusta el trabajo completo: entender cómo funciona el negocio, diseñar la interfaz, modelar los datos y llevarlo a producción. Mi stack principal es React con TypeScript en el frontend, y Python, Node.js, Supabase y Firebase en el backend. También desarrollo apps móviles con Flutter y de escritorio con Python.",
-      "Ahora mismo estoy convirtiendo VendeFlex, mi app de gestión para negocios de importación, en un SaaS multiusuario con suscripciones, y ampliando mi trabajo hacia automatizaciones con inteligencia artificial.",
+      "Soy desarrollador de software, formado en Ciencias de la Computación. Desde hace más de tres años trabajo como freelance bajo la marca JA CubanCode, creando productos reales para negocios: sistemas de gestión, automatizaciones, bots, sitios con panel de administración y aplicaciones a medida.",
+      "Me gusta el trabajo completo: entender cómo funciona el negocio, modelar los datos, diseñar la arquitectura y llevarlo a producción con pruebas. Trabajo con React y TypeScript en el frontend; Python (FastAPI), PostgreSQL y Supabase en el backend; y empaqueto para Android y escritorio con Capacitor, Tauri y Flutter.",
+      "Ahora mismo estoy llevando VendeFlex a un SaaS multiempresa con un bot de Telegram que hace de recepcionista, cobrador y asistente, y un agente con IA que consulta los datos del negocio respetando permisos. En paralelo construyo PlanFlex, que combina un modelo de lenguaje con un planificador determinista, y un bot que publica propiedades en Marianne Houses desde Telegram.",
     ],
     facts: [
-      { label: "Ubicación", value: "Cuba · remoto" },
+      { label: "Ubicación", value: "Cuba · remoto o presencial" },
       { label: "Formación", value: "Ciencias de la Computación" },
-      { label: "Experiencia", value: "2 años · freelance" },
+      { label: "Experiencia", value: "3+ años · freelance" },
       { label: "Busco", value: "Proyectos y empleo full stack" },
     ],
   },
@@ -68,15 +69,19 @@ export const siteData: SiteData = {
     },
     {
       title: "Backend y datos",
-      items: ["Node.js", "Python", "Supabase", "Firebase", "PostgreSQL", "SQLite", "APIs REST"],
+      items: ["Python", "FastAPI", "Node.js", "PostgreSQL", "Supabase (RLS)", "SQLAlchemy", "SQLite", "Firebase", "APIs REST"],
     },
     {
       title: "Móvil y escritorio",
-      items: ["Flutter", "Dart", "Riverpod", "Python + Flet", "Tkinter"],
+      items: ["Capacitor (Android)", "Tauri", "PWA offline", "Flutter", "Python + Flet", "Tkinter"],
     },
     {
-      title: "Herramientas",
-      items: ["Git", "GitHub", "Vercel", "Cloudinary", "ESLint", "C#"],
+      title: "IA y automatización",
+      items: ["Bots de Telegram", "Agentes con IA (Claude)", "Webhooks", "Supabase Edge Functions", "pg_cron", "Salidas JSON validadas", "Reportes automáticos en PDF"],
+    },
+    {
+      title: "Calidad y herramientas",
+      items: ["pytest", "Vitest", "Pruebas de propiedades", "PGlite", "Alembic", "Git", "Vercel", "C#"],
     },
   ],
 
@@ -84,14 +89,14 @@ export const siteData: SiteData = {
     {
       slug: "vendeflex",
       title: "VendeFlex",
-      kind: "SaaS · PWA",
+      kind: "SaaS multiempresa · PWA, Android y escritorio",
       category: "software",
       year: "2026",
       status: "En evolución",
       featured: true,
       summary:
-        "Aplicación de gestión para negocios de importación y compra local: inventario, ventas, clientes, finanzas e inversiones en una sola app instalable.",
-      tech: ["React", "TypeScript", "Zustand", "Tailwind CSS", "Supabase", "PWA"],
+        "Plataforma de gestión para pequeños negocios (tiendas, importadores, restaurantes, salones): punto de venta, inventario, contabilidad, nómina y un bot de Telegram con IA que automatiza el trabajo diario. Funciona sin conexión y se sincroniza entre equipos.",
+      tech: ["React", "TypeScript", "Supabase", "PostgreSQL", "Edge Functions", "Telegram API", "Claude API", "Dexie", "Capacitor", "Tauri"],
       cover: {
         src: "/projects/vendeflex-dashboard.jpg",
         alt: "Dashboard de VendeFlex con caja, patrimonio, ganancia del día y stock",
@@ -107,76 +112,50 @@ export const siteData: SiteData = {
         context:
           "Muchos vendedores llevan su negocio de importación en hojas de Excel: compras en varias monedas, envíos que hay que repartir entre productos, ventas fiadas y un margen real que casi nadie conoce con exactitud.",
         solution:
-          "VendeFlex convierte ese Excel en una aplicación. Cada compra se registra como una inversión, el costo de envío se reparte automáticamente entre los productos y el punto de venta descuenta stock y calcula la ganancia real de cada venta. El dashboard muestra caja, patrimonio, capital recuperado y ROI en USD, CUP o MLC.",
+          "VendeFlex empezó convirtiendo ese Excel en una app y hoy es una plataforma con un núcleo común (empresas, permisos, inventario por movimientos, contabilidad de partida doble y sincronización offline) y módulos que se activan según el tipo de negocio. Encima corre un bot de Telegram que trabaja como un empleado más: avisa, cobra, agenda y resume el día.",
         highlights: [
-          "Punto de venta con carrito, métodos de pago y ventas a crédito",
-          "Costo real por producto, con el envío de importación prorrateado",
-          "Inversiones con seguimiento de capital recuperado y ROI",
-          "Multimoneda (USD, CUP, MLC) con tasa de cambio configurable",
-          "Clientes con historial de compras e integración con WhatsApp",
-          "Importación desde Excel, copias de seguridad y app instalable (PWA)",
+          "Bot de Telegram sobre webhooks y Edge Functions: resumen diario, cobro de fiados, recordatorios de citas con confirmación y bandeja de salida con reintentos",
+          "Agente con IA (Claude) que responde preguntas en texto libre sobre ventas, caja y stock, solo lectura y con los mismos permisos del servidor",
+          "Sincronización offline entre dispositivos con inventario por movimientos: dos cajas vendiendo sin conexión se suman, no se pisan",
+          "Seguridad en la base de datos: Row Level Security por empresa y puesto, auditoría de cambios de permisos con aviso por Telegram",
+          "Pruebas automáticas en tres niveles, incluido el SQL real en Postgres embebido (PGlite) y pruebas de propiedades con miles de operaciones al azar",
+          "Multimoneda (USD, CUP, MLC) con tasa automática, contabilidad de partida doble y nómina",
+          "Una sola base de código publicada como PWA, app de Android (Capacitor) y de escritorio (Tauri)",
         ],
-        role: "Producto completo: idea, diseño de la interfaz, modelo de datos y desarrollo.",
-        next: "Evolución a una plataforma multiusuario con cuentas, sincronización en la nube y planes de suscripción.",
+        role: "Producto completo: idea, arquitectura, modelo de datos, backend, bot, integración de IA e interfaz.",
+        next: "Planes de suscripción conectados a los módulos de cada empresa y canal de WhatsApp para el bot (ya preparado con webhook firmado).",
       },
     },
     {
-      slug: "marianne-houses",
-      title: "Marianne Houses",
-      client: "Inmobiliaria · La Habana",
-      kind: "Web inmobiliaria",
-      category: "web",
+      slug: "planflex",
+      title: "PlanFlex",
+      featured: true,
+      kind: "App web con IA · Full stack",
+      category: "software",
+      year: "2026",
+      status: "En desarrollo",
       summary:
-        "Sitio para una inmobiliaria de residencias de alto nivel: catálogo de propiedades en venta y renta, con panel de administración propio.",
-      tech: ["React", "TypeScript", "Tailwind CSS", "Firebase", "Cloudinary", "Python"],
+        "Planificador que convierte lo que escribes en lenguaje natural (\u201cquiero leer 1 hora por la mañana\u201d) en un horario por bloques sin choques, ordenado por prioridad.",
+      tech: ["Python", "FastAPI", "SQLAlchemy", "Alembic", "pytest", "React", "TypeScript", "Tailwind CSS", "Vitest", "LLM"],
       cover: {
-        src: "/projects/marianne-houses.jpg",
-        alt: "Portada de Marianne Houses: Exclusividad y elegancia en La Habana",
+        src: "/projects/planflex.jpg",
+        alt: "Pantallas de PlanFlex: planificar con la IA, horario de hoy y resumen de la semana",
       },
-      liveUrl: "https://mariannehouses.com",
-      repoUrl: "https://github.com/josuetamayo05/Real-Estate-Project",
       caseStudy: {
         context:
-          "La inmobiliaria necesitaba un catálogo propio, con una imagen a la altura de sus propiedades, que su equipo pudiera actualizar sin depender de un programador.",
+          "Organizar la semana en un calendario es tedioso: hay que decidir a mano a qué hora va cada cosa, encajarla alrededor de clases o trabajo y rehacerlo todo cuando algo cambia.",
         solution:
-          "Diseñé una web de estética premium y un panel de administración con acceso protegido para crear y editar propiedades. Las imágenes se sirven optimizadas desde Cloudinary y cada propiedad tiene su propia página, lista para compartir y posicionar en buscadores.",
+          "El usuario escribe sus planes como hablaría. Un modelo de lenguaje solo interpreta el texto y lo traduce a tareas en JSON validado; el usuario las confirma o corrige antes de guardar nada. Después, un planificador determinista (sin IA) coloca los bloques respetando eventos fijos, prioridades y franjas preferidas, y explica lo que no cupo.",
         highlights: [
-          "Catálogo con filtros por zona y tipo de operación (venta o renta)",
-          "Ficha de propiedad con galería y contacto directo por WhatsApp",
-          "Panel de administración con inicio de sesión (Firebase)",
-          "Imágenes optimizadas en Cloudinary, con scripts de carga masiva en Python",
-          "SEO técnico: metadatos por página, sitemap y robots.txt",
+          "Separación IA / lógica: el horario es reproducible y se prueba con pytest sin red",
+          "Planificador voraz que compara dos estrategias y nunca sacrifica una tarea más prioritaria",
+          "API REST con FastAPI y Pydantic: esquemas Create/Update/Read y protección contra asignación masiva",
+          "Base de datos con SQLAlchemy y migraciones Alembic, con restricciones también en la BD",
+          "Frontend React + TypeScript estricto, con tests de Vitest y Testing Library",
+          "Registro de decisiones técnicas documentado en el repositorio",
         ],
-        role: "Diseño, desarrollo frontend, panel de administración y despliegue.",
-      },
-    },
-    {
-      slug: "js-concept",
-      title: "JS Concept",
-      client: "Negocio propio · Ropa deportiva",
-      kind: "E‑commerce",
-      category: "web",
-      summary:
-        "Tienda online de mi propio negocio de ropa deportiva, tecnología y suplementos: catálogo con búsqueda y filtros, carrito y pedido por WhatsApp, con panel de administración.",
-      tech: ["React", "TypeScript", "Tailwind CSS", "Zustand", "Firebase", "Cloudinary", "Vite"],
-      cover: {
-        src: "/projects/js-concept.jpg",
-        alt: "Portada de JS Concept: Tu Selección de Vida, con catálogo de ropa deportiva",
-      },
-      liveUrl: "https://jsconcept.site",
-      repoUrl: "https://github.com/josuetamayo05/Gym-Shop",
-      caseStudy: {
-        context:
-          "Necesitaba un canal de venta propio para mi negocio, donde los clientes pudieran ver todo el catálogo ordenado en lugar de depender de publicaciones sueltas en redes.",
-        solution:
-          "Una tienda con estética limpia y editorial, catálogo filtrable por categoría y tipo de producto, y un carrito que envía el pedido por WhatsApp. Los productos se gestionan desde un panel de administración propio, con imágenes alojadas en Cloudinary.",
-        highlights: [
-          "Búsqueda, filtros por categoría y tipo de producto, y ordenación",
-          "Ficha de producto compartible desde redes",
-          "Carrito con pedido directo por WhatsApp",
-          "Panel de administración con Firebase y subida de imágenes a Cloudinary",
-        ],
-        role: "Producto completo: negocio, diseño, desarrollo y despliegue.",
+        role: "Producto completo: arquitectura, backend, planificador, integración con IA y frontend.",
+        next: "Integración del modelo de lenguaje, interfaz móvil final y autenticación con JWT.",
       },
     },
     {
@@ -211,37 +190,36 @@ export const siteData: SiteData = {
       },
     },
     {
-      slug: "flower-shop",
-      title: "Flower Shop",
-      client: "Floristería artesanal · La Habana",
-      kind: "E‑commerce",
+      slug: "marianne-houses",
+      title: "Marianne Houses",
+      client: "Inmobiliaria · La Habana",
+      kind: "Web inmobiliaria · Automatización",
       category: "web",
       summary:
-        "Tienda online para una floristería de ramos artesanales: colecciones, carrito y pedido directo por WhatsApp.",
-      tech: ["React", "TypeScript", "Tailwind CSS", "Vite"],
+        "Sitio para una inmobiliaria de residencias de alto nivel: catálogo de propiedades con panel propio, flujo automatizado de fotos y un bot de Telegram (en desarrollo) para publicar casas sin tocar código.",
+      tech: ["React", "TypeScript", "Firebase", "Cloudinary API", "Python", "Telegram API", "Bash"],
       cover: {
-        src: "/projects/flower-shop.jpg",
-        alt: "Portada de Flower Shop: Minimalismo floral con esencia natural",
+        src: "/projects/marianne-houses.jpg",
+        alt: "Portada de Marianne Houses: Exclusividad y elegancia en La Habana",
       },
-      gallery: [
-        {
-          src: "/projects/flower-shop-catalogo.jpg",
-          alt: "Colecciones destacadas de Flower Shop con botón de pedido por WhatsApp",
-        },
-      ],
-      liveUrl: "https://pflowershop.vercel.app",
+      liveUrl: "https://mariannehouses.com",
+      repoUrl: "https://github.com/josuetamayo05/Real-Estate-Project",
       caseStudy: {
         context:
-          "Un negocio que vendía principalmente por Instagram necesitaba un catálogo ordenado donde el cliente pudiera elegir, armar su pedido y enviarlo sin fricción.",
+          "La inmobiliaria necesitaba un catálogo propio, con una imagen a la altura de sus propiedades, que su equipo pudiera actualizar sin depender de un programador.",
         solution:
-          "Una tienda con identidad visual propia (tipografía editorial y paleta rosada), colecciones destacadas y un carrito que genera el mensaje de pedido listo para enviar por WhatsApp. Sin pasarela de pago, que es lo que encaja con cómo compra su cliente.",
+          "Diseñé una web de estética premium y un panel de administración con acceso protegido para crear y editar propiedades. Las imágenes se sirven optimizadas desde Cloudinary y cada propiedad tiene su propia página, lista para compartir y posicionar en buscadores.",
         highlights: [
-          "Colecciones y productos destacados (“Más pedido”)",
-          "Página individual por producto, enlazable desde redes",
-          "Carrito que arma el pedido y lo envía por WhatsApp",
-          "Diseño mobile‑first: la mayoría de las visitas llegan desde el móvil",
+          "Catálogo con filtros por zona y tipo de operación (venta o renta)",
+          "Ficha de propiedad con galería y contacto directo por WhatsApp",
+          "Panel de administración con inicio de sesión (Firebase)",
+          "Script que importa las fotos recibidas por WhatsApp, las ordena y las reduce antes de subirlas",
+          "Carga masiva a la API de Cloudinary con Python",
+          "En desarrollo: bot de Telegram que recibe fotos y datos de una casa y la publica en la web mediante APIs",
+          "SEO técnico: metadatos por página, sitemap y robots.txt",
         ],
-        role: "Diseño y desarrollo completo, sobre una base de e‑commerce reutilizable propia.",
+        role: "Diseño, desarrollo, panel de administración, automatizaciones y despliegue.",
+        next: "Terminar el bot de publicación para que la clienta añada propiedades desde el móvil.",
       },
     },
     {
@@ -267,12 +245,32 @@ export const siteData: SiteData = {
     {
       slug: "instinct-simulator",
       title: "Instinct Simulator",
-      kind: "Intérprete y simulación",
+      client: "Proyecto universitario · Ciencias de la Computación",
+      kind: "Compilador e intérprete",
       category: "software",
       summary:
-        "Intérprete de un lenguaje propio para programar el comportamiento de criaturas y simulador visual de su mundo, con tests automatizados.",
-      tech: ["Python", "Tkinter", "unittest"],
+        "Lenguaje de programación propio, con lexer, parser e intérprete escritos desde cero, para programar el comportamiento de criaturas en un mundo simulado.",
+      tech: ["Python", "Lexer", "Parser", "AST", "Tkinter", "unittest"],
+      cover: {
+        src: "/projects/instinct-simulator.jpg",
+        alt: "Instinct Simulator en ejecución: mapa con criaturas y registro de eventos",
+      },
       repoUrl: "https://github.com/josuetamayo05/INSTINCT-SIMULATOR",
+      caseStudy: {
+        context:
+          "El proyecto pedía diseñar un lenguaje con el que cada especie define su \u201cinstinto\u201d (moverse, atacar, comer, reproducirse) según lo que percibe, y un simulador que ejecute a todas las criaturas turno a turno.",
+        solution:
+          "Implementé el pipeline completo de un lenguaje: análisis léxico, análisis sintáctico hacia un árbol de sintaxis (AST), validación en tiempo de carga e intérprete. El mundo se simula por ticks con semilla fija, así cada partida es reproducible, y una interfaz en Tkinter permite preparar el mapa y ver la ejecución en vivo.",
+        highlights: [
+          "Lexer, parser con AST e intérprete propios, sin librerías de parsing",
+          "Errores de compilación con número de línea: etiquetas inexistentes, aridad incorrecta, asignar a una percepción",
+          "Errores de ejecución aislados: matan a la criatura y quedan en el registro sin detener la simulación",
+          "Percepciones, acciones y funciones del lenguaje conectadas al estado del mundo",
+          "Simulación determinista con semilla: reiniciar repite la partida idéntica",
+          "60 tests con unittest sobre lexer, parser y simulación",
+        ],
+        role: "Diseño del lenguaje, compilador, intérprete, simulación e interfaz.",
+      },
     },
   ],
 

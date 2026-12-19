@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { whatsappLink } from "../../data/siteData";
 import Logo from "../ui/Logo";
+import ThemeToggle from "../ui/ThemeToggle";
 
 const navItems = [
   { label: "Sobre mí", hash: "sobre-mi" },
@@ -69,23 +70,26 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <a
-          href={whatsappLink("Hola Josué, vi tu web y me gustaría hablar contigo.")}
-          target="_blank"
-          rel="noreferrer"
-          className="btn-primary hidden py-2 md:inline-flex"
-        >
-          Hablemos
-        </a>
+        <div className="flex items-center gap-2">
+          <ThemeToggle />
+          <a
+            href={whatsappLink("Hola Josué, vi tu web y me gustaría hablar contigo.")}
+            target="_blank"
+            rel="noreferrer"
+            className="btn-primary hidden py-2 md:inline-flex"
+          >
+            Hablemos
+          </a>
 
-        <button
-          onClick={() => setIsOpen((v) => !v)}
-          className="grid h-10 w-10 place-items-center rounded-full border border-white/10 text-zinc-100 md:hidden"
-          aria-label={isOpen ? "Cerrar menú" : "Abrir menú"}
-          aria-expanded={isOpen}
-        >
-          {isOpen ? <X size={18} /> : <Menu size={18} />}
-        </button>
+          <button
+            onClick={() => setIsOpen((v) => !v)}
+            className="grid h-10 w-10 place-items-center rounded-full border border-white/10 text-zinc-100 md:hidden"
+            aria-label={isOpen ? "Cerrar menú" : "Abrir menú"}
+            aria-expanded={isOpen}
+          >
+            {isOpen ? <X size={18} /> : <Menu size={18} />}
+          </button>
+        </div>
       </div>
 
       {isOpen && (
