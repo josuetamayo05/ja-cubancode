@@ -97,8 +97,8 @@ export default function Hero() {
               src={person.photo.src}
               alt={person.photo.alt}
               className="h-full w-full object-cover object-top"
-              width={927}
-              height={1055}
+              width={1000}
+              height={1250}
               fetchPriority="high"
             />
             <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-ink-950/80 to-transparent" />
