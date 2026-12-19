@@ -50,13 +50,13 @@ export const siteData: SiteData = {
 
   about: {
     paragraphs: [
-      "Soy desarrollador de software, formado en Ciencias de la Computación. Desde hace más de tres años trabajo como freelance bajo la marca JA CubanCode, creando productos reales para negocios: sistemas de gestión, automatizaciones, bots, sitios con panel de administración y aplicaciones a medida.",
+      "Soy desarrollador de software y estudiante de Ciencias de la Computación en la Universidad de La Habana. Desde 2023 trabajo como freelance bajo la marca JA CubanCode, creando productos reales para negocios: sistemas de gestión, automatizaciones, bots, sitios con panel de administración y aplicaciones a medida.",
       "Me gusta el trabajo completo: entender cómo funciona el negocio, modelar los datos, diseñar la arquitectura y llevarlo a producción con pruebas. Trabajo con React y TypeScript en el frontend; Python (FastAPI), PostgreSQL y Supabase en el backend; y empaqueto para Android y escritorio con Capacitor, Tauri y Flutter.",
       "Ahora mismo estoy llevando VendeFlex a un SaaS multiempresa con un bot de Telegram que hace de recepcionista, cobrador y asistente, y un agente con IA que consulta los datos del negocio respetando permisos. En paralelo construyo PlanFlex, que combina un modelo de lenguaje con un planificador determinista, y un bot que publica propiedades en Marianne Houses desde Telegram.",
     ],
     facts: [
       { label: "Ubicación", value: "Cuba · remoto o presencial" },
-      { label: "Formación", value: "Ciencias de la Computación" },
+      { label: "Formación", value: "Ciencias de la Computación (en curso)" },
       { label: "Experiencia", value: "3+ años · freelance" },
       { label: "Busco", value: "Proyectos y empleo full stack" },
     ],

@@ -69,7 +69,7 @@ CONTENT = {
         "title": "CV · Josué Tamayo",
         "role": "Desarrollador Full Stack · Python, TypeScript, React · Automatización e IA",
         "contact": "Cuba · remoto o presencial",
-        "sections": ["Perfil", "Experiencia", "Proyectos", "Habilidades técnicas", "Formación"],
+        "sections": ["Perfil", "Experiencia", "Proyectos", "Habilidades técnicas", "Formación", "Idiomas"],
         "profile": (
             "Desarrollador full stack con más de 3 años construyendo productos de software para negocios. "
             "Llevo proyectos de principio a fin: modelo de datos, APIs con Python (FastAPI) y PostgreSQL/Supabase, "
@@ -124,14 +124,15 @@ CONTENT = {
             ("Multiplataforma", "Capacitor (Android), Tauri (escritorio), Flutter, Python + Flet, Tkinter"),
             ("Calidad", "pytest, Vitest, Testing Library, PGlite, pruebas de propiedades, Git, GitHub"),
         ],
-        "edu": "<b>Ciencias de la Computación</b> · Universidad de La Habana (MATCOM)",
+        "edu": "<b>Licenciatura en Ciencias de la Computación</b> · Universidad de La Habana (MATCOM) · en curso",
+        "langs": "<b>Español</b> nativo · <b>Inglés</b> intermedio",
     },
     "en": {
         "file": "josue-tamayo-cv-en.pdf",
         "title": "Resume · Josué Tamayo",
         "role": "Full Stack Developer · Python, TypeScript, React · Automation & AI",
         "contact": "Cuba · remote or on-site",
-        "sections": ["Summary", "Experience", "Projects", "Technical skills", "Education"],
+        "sections": ["Summary", "Experience", "Projects", "Technical skills", "Education", "Languages"],
         "profile": (
             "Full stack developer with 3+ years building software products for businesses. I own projects end to end: "
             "data modeling, Python (FastAPI) and PostgreSQL/Supabase APIs, React and TypeScript interfaces, and "
@@ -185,7 +186,8 @@ CONTENT = {
             ("Cross-platform", "Capacitor (Android), Tauri (desktop), Flutter, Python + Flet, Tkinter"),
             ("Quality", "pytest, Vitest, Testing Library, PGlite, property-based testing, Git, GitHub"),
         ],
-        "edu": "<b>B.Sc. Computer Science</b> · University of Havana (MATCOM)",
+        "edu": "<b>B.Sc. in Computer Science</b> · University of Havana (MATCOM) · in progress",
+        "langs": "<b>Spanish</b> native · <b>English</b> intermediate",
     },
 }
 
@@ -223,7 +225,8 @@ def build(lang, outdir):
         ("TOPPADDING", (0, 0), (-1, -1), 1), ("BOTTOMPADDING", (0, 0), (-1, -1), 2),
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
     ]))
-    story += [KeepTogether([*section(sec[3]), skills]), *section(sec[4]), Paragraph(c["edu"], S["body"])]
+    story += [KeepTogether([*section(sec[3]), skills]), *section(sec[4]), Paragraph(c["edu"], S["body"]),
+              *section(sec[5]), Paragraph(c["langs"], S["body"])]
     doc.build(story)
 
 
