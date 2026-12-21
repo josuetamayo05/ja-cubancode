@@ -48,7 +48,12 @@ export default function ProjectPage() {
               </span>
             )}
           </div>
-          <h1 className="mt-4 text-4xl font-semibold sm:text-6xl">{project.title}</h1>
+          <h1 className="mt-4 flex items-center gap-4 text-4xl font-semibold sm:text-6xl">
+            {project.logo && (
+              <img src={project.logo.src} alt={project.logo.alt} className="h-12 w-12 shrink-0 rounded-[22%] shadow-sm sm:h-16 sm:w-16" />
+            )}
+            {project.title}
+          </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed">{project.summary}</p>
 
           <div className="mt-8 flex flex-wrap gap-3">

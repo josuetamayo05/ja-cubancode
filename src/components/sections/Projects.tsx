@@ -51,7 +51,12 @@ function FeaturedProject({ project }: { project: Project }) {
             </span>
           )}
         </div>
-        <h3 className="mt-4 text-2xl font-semibold sm:text-3xl">{project.title}</h3>
+        <h3 className="mt-4 flex items-center gap-3 text-2xl font-semibold sm:text-3xl">
+          {project.logo && (
+            <img src={project.logo.src} alt={project.logo.alt} className="h-10 w-10 shrink-0 rounded-[22%] shadow-sm" />
+          )}
+          {project.title}
+        </h3>
         <p className="mt-1 font-mono text-xs text-zinc-500">{project.kind}</p>
         <p className="mt-4 leading-relaxed">{project.summary}</p>
 
@@ -111,7 +116,12 @@ function ProjectCard({ project }: { project: Project }) {
             {project.client ?? project.kind}
           </p>
           <h3 className="mt-2 flex items-center justify-between gap-3 text-lg font-semibold">
-            {project.title}
+            <span className="flex items-center gap-2.5">
+              {project.logo && (
+                <img src={project.logo.src} alt={project.logo.alt} className="h-7 w-7 shrink-0 rounded-[22%]" />
+              )}
+              {project.title}
+            </span>
             <ArrowUpRight
               size={18}
               className="shrink-0 text-zinc-500 transition-colors group-hover:text-accent"

@@ -96,6 +96,7 @@ export const siteData: SiteData = {
       featured: true,
       summary:
         "Plataforma de gestión para pequeños negocios (tiendas, importadores, restaurantes, salones): punto de venta, inventario, contabilidad, nómina y un bot de Telegram con IA que automatiza el trabajo diario. Funciona sin conexión y se sincroniza entre equipos.",
+      logo: { src: "/projects/vendeflex-logo.svg", alt: "Logo de VendeFlex" },
       tech: ["React", "TypeScript", "Supabase", "PostgreSQL", "Edge Functions", "Telegram API", "Claude API", "Dexie", "Capacitor", "Tauri"],
       cover: {
         src: "/projects/vendeflex-dashboard.jpg",

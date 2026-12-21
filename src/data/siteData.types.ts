@@ -32,6 +32,8 @@ export type Project = {
   status?: string;
   summary: string;
   tech: string[];
+  /** Logo o ícono del producto (opcional), ej: "/projects/vendeflex-logo.svg" */
+  logo?: Image;
   cover?: Image;
   gallery?: Image[];
   liveUrl?: string;
